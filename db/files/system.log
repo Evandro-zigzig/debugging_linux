@@ -1,0 +1,5 @@
+2024-01-15 08:00:00 [INFO] PostgreSQL 16.1 starting up
+2024-01-15 08:00:01 [INFO] listening on IPv4 address "0.0.0.0", port 5432
+2024-01-15 08:00:02 [INFO] database system was shut down at 2024-01-15 07:59:58
+2024-01-15 08:00:03 [INFO] database system is ready to accept connections
+2024-01-15 08:00:04 [INFO] autovacuum launcher started

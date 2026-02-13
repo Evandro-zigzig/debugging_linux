@@ -1,0 +1,5 @@
+2024-01-15 09:00:12 [INFO] connection received: host=127.0.0.1 port=5432
+2024-01-15 09:00:13 [INFO] connection authorized: user=postgres database=testdb
+2024-01-15 09:15:22 [INFO] SELECT * FROM users executed successfully
+2024-01-15 09:30:45 [INFO] INSERT INTO logs completed
+2024-01-15 10:00:01 [INFO] checkpoint starting: time
